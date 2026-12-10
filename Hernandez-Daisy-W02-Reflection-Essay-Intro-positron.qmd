@@ -47,7 +47,9 @@ So far I have set up GitHub Copilot inside Positron and have access to Positron 
 
 ## GitHub Copilot: helpful or distracting?
 
-[GitHub Copilot setup in Positron](copilot-setup.png) --\>
+```         
+![GitHub Copilot connected in Positron](copilot-setup.png)
+```
 
 > I strongly recommend using GitHub Copilot, which is free if you apply for an education account. Apply for it, take a screenshot showing you were accepted, play with it, and tell me whether you find it helpful or distracting.
 
@@ -57,6 +59,6 @@ Overall, I find Copilot more helpful than distracting. Most of its suggestions a
 
 # Appendix
 
-**GitHub Repository:** [Intro-Positron](https://github.com/daisyxhernandez20-oss/Intro-Positron)
+**GitHub Repository:** [Hernandez-Daisy-W02-Reflection-Essay-Intro-positron](https://github.com/daisyxhernandez20-oss/Hernandez-Daisy-W02-Reflection-Essay-Intro-positron)
 
-**GitHub Pages:** [Intro-Positron Pages](https://daisyxhernandez20-oss.github.io/Intro-Positron/)
+**GitHub Pages:** [W02 Reflection Essay](https://daisyxhernandez20-oss.github.io/Hernandez-Daisy-W02-Reflection-Essay-Intro-positron/)
