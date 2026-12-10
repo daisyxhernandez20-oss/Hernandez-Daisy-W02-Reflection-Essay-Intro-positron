@@ -1,0 +1,62 @@
+---
+title: "W02-Reflection Essay-Intro-Positron"
+author: "Daisy Hernandez"
+date: "2026-12-10"
+format: 
+  html: 
+    minimal: true
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    embed-resources: true
+editor: visual
+---
+
+# Positron vs. RStudio
+
+> Based on what you learned from Step 1 and Step 3, what do you like about Positron compared with RStudio?
+
+What I noticed right away is that Positron feels faster and smoother to use than RStudio. Positron was designed with data science in mind, so the workspace feels cleaner and easier to move around in. I like that I can open a whole project folder, see my files, variables, and plots in one place, and jump between them without the interface feeling cluttered. The command palette and search bar make it quick to find commands and files, and the support for extensions means I can add tools as I need them. Overall, Positron makes working in R feel more modern and a lot less clunky.
+
+# Using AI Inside Positron
+
+## The various ways to use AI in Positron
+
+> Describe the various ways you can use AI inside Positron. Some are free while others are not.
+
+The biggest advantage of AI inside Positron is that it is built into the same environment where I am already writing code. Instead of copying code into a separate chatbot or explaining my screen, the AI tools in Positron can work with:
+
+- The scripts and Quarto files I have open
+- The variables and data stored in my session
+- The plots and tables I have created
+- The code I have run and the output or errors it produced
+
+The main AI options include:
+
+- **GitHub Copilot**, which gives inline code suggestions as I type. It has a free tier with a regular GitHub account, and students can apply for a free education plan with higher limits.
+- **Positron Assistant**, a built in chat assistant that can read my open files and session, explain errors, and help debug or improve outputs like plots. It connects to an AI model provider, which may require a paid account or API key.
+- **Databot**, an exploratory data analysis assistant that writes R or Python code, runs it, looks at the results, and then suggests next steps. Because every step is real code, I can review and rerun what it did.
+
+I like that these tools can work directly with my files and data, and that I can highlight a section of code and ask for an edit right in the editor instead of rewriting it by hand.
+
+## AI tools I installed and found beneficial
+
+> Which AI tools have you installed or set up? Which AI tools did you find beneficial for you?
+
+So far I have set up GitHub Copilot inside Positron and have access to Positron Assistant. Copilot is the one I have used the most. I found it most beneficial when I already know what my code should do, because it can fill in the repetitive boilerplate for me. I also learned that typing "Q:" before a comment gets me shorter, chat style answers, which is useful when I just need a quick explanation.
+
+## GitHub Copilot: helpful or distracting?
+
+[GitHub Copilot setup in Positron](copilot-setup.png) --\>
+
+> I strongly recommend using GitHub Copilot, which is free if you apply for an education account. Apply for it, take a screenshot showing you were accepted, play with it, and tell me whether you find it helpful or distracting.
+
+I applied for a GitHub Student/Education account to get free Copilot access, but my application was not accepted. Instead, I am using Copilot through the free tier with my regular GitHub account, which still gives me inline suggestions and chat inside Positron.
+
+Overall, I find Copilot more helpful than distracting. Most of its suggestions are boilerplate I would have had to write anyway, so it saves time. When a suggestion is wrong, I just type what I actually want and it adjusts to follow my lead. I do not expect it to write whole functions from scratch, but as a helper that speeds up the parts I already understand, it fits well into how I work. The key for me is treating it as a tool that supports my coding, not something that replaces my own thinking.
+
+# Appendix
+
+**GitHub Repository:** [Intro-Positron](https://github.com/daisyxhernandez20-oss/Intro-Positron)
+
+**GitHub Pages:** [Intro-Positron Pages](https://daisyxhernandez20-oss.github.io/Intro-Positron/)
